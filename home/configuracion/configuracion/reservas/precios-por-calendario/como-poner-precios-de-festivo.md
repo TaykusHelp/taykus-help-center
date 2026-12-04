@@ -28,7 +28,9 @@ A continuación, se detallan los pasos a seguir:
 {% step %}
 ### Crear el calendario de precios de festivos
 
-Salta este paso si ya tienes uno de festivos, o si el festivo usará unos precios que ya existen (por ejemplo, los de fin de semana).
+{% hint style="warning" %}
+**Este paso solo es para crear unos precios nuevos.** Si el festivo va a cobrar unos precios que ya tienes creados (por ejemplo, los de fin de semana) o ya tienes un calendario de festivos, **no crees nada**: salta este paso y ve directamente a **Añadir los días festivos**.
+{% endhint %}
 
 * Clica en :heavy\_plus\_sign:.
 *   Se abrirá esta ventana:
