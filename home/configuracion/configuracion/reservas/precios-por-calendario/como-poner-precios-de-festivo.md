@@ -38,6 +38,9 @@ Salta este paso si ya tienes uno de festivos, o si el festivo usará unos precio
     * **Nombre:** _Festivo_.
     * **Prioridad:** tiene que ser mayor que la de los demás. Te recomendamos _100_.
     * No rellenes nada más y clica en **Guardar**.
+*   Añade a este calendario las franjas con los precios del festivo. Se hace igual que en cualquier calendario de precios: sigue el paso **Añadir las franjas de precio** de este artículo:
+
+    <a href="como-poner-precios-al-horario.md" class="button primary">Cómo poner precios al horario</a>
 {% endstep %}
 
 {% step %}
