@@ -28,7 +28,9 @@ A continuación, se detallan los pasos a seguir:
 {% step %}
 ### Crear el calendario de precios de festivos
 
-Salta este paso si ya tienes uno de festivos, o si el festivo usará unos precios que ya existen (por ejemplo, los de fin de semana).
+{% hint style="warning" %}
+**Este paso solo es para crear unos precios nuevos.** Si el festivo va a cobrar unos precios que ya tienes creados (por ejemplo, los de fin de semana) o ya tienes un calendario de festivos, **no crees nada**: salta este paso y ve directamente a **Añadir los días festivos**.
+{% endhint %}
 
 * Clica en :heavy\_plus\_sign:.
 *   Se abrirá esta ventana:
@@ -38,6 +40,9 @@ Salta este paso si ya tienes uno de festivos, o si el festivo usará unos precio
     * **Nombre:** _Festivo_.
     * **Prioridad:** tiene que ser mayor que la de los demás. Te recomendamos _100_.
     * No rellenes nada más y clica en **Guardar**.
+*   Añade a este calendario las franjas con los precios del festivo. Se hace igual que en cualquier calendario de precios: sigue el paso **Añadir las franjas de precio** de este artículo:
+
+    <a href="como-poner-precios-al-horario.md" class="button primary">Cómo poner precios al horario</a>
 {% endstep %}
 
 {% step %}
