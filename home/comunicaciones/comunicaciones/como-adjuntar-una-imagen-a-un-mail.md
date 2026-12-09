@@ -2,30 +2,23 @@
 
 Puedes incluir imágenes en los correos enviados desde Taykus para personalizar tus comunicaciones y hacerlas más visuales.
 
-Para insertar una imagen, primero tiene que estar publicada en internet, porque el editor la añade con su dirección (URL). Lo más sencillo es subirla a la galería del club y copiar su dirección desde ahí.
-
-### Vídeo explicativo
-
-{% embed url="https://youtu.be/NGbdNmuGzqo" %}
+Para insertar una imagen, primero tienes que subirla a los archivos de Comunicaciones, porque el editor la añade con su dirección (URL).
 
 A continuación, se detallan los pasos a seguir:
 
 {% stepper %}
 {% step %}
-### Sube la imagen a la galería del club
+### Sube la imagen a Archivos
 
-* Sube la imagen a la galería de la zona de clientes del club. Para saber cómo, consulta este artículo:
-
-<a href="https://app.gitbook.com/s/V0h7jTfpeuZY1RmPEtNK/configuracion/zona-de-jugadores#galeria" class="button primary">Cómo subir una imagen a la galería</a>
+* Clica en el icono ⚙ de la esquina superior derecha y entra en **Configuración**.
+* Entra en **Comunicaciones** y abre la pestaña **Archivos**.
+* Sube la imagen desde tu ordenador. Una vez subida, aparece en la lista de archivos.
 {% endstep %}
 
 {% step %}
 ### Copia la dirección de la imagen
 
-* Entra en la web de tu club y localiza la imagen en la galería, al pie de la página.
-* Clica sobre ella con el botón derecho del ratón y selecciona **Copiar dirección de imagen**.
-
-> **Importante:** copia la dirección de la imagen, no la imagen en sí.
+* Junto a la imagen, clica en **Copiar en el portapapeles**. Se copia la dirección (URL) de la imagen.
 {% endstep %}
 
 {% step %}
@@ -46,7 +39,7 @@ A continuación, se detallan los pasos a seguir:
 *   Sitúa el cursor en el lugar en el que quieras mostrar la imagen y clica en el icono **Insertar imagen** de la barra de herramientas.<br>
 
     <figure><img src="../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
-*   Pega la dirección que has copiado previamente en el campo **URL** y pulsa **Insertar**.
+*   Pega la dirección que has copiado en el campo **URL** y pulsa **Insertar**.
 
     La imagen aparecerá directamente dentro del contenido del correo.
 {% endstep %}
