@@ -26,6 +26,8 @@ A continuación, se detallan los pasos a seguir:
 *   Se abre **Subir Archivos**. Clica en el recuadro **CLICK OR DROP** o arrastra la imagen hasta él.<br>
 
     <figure><img src="../.gitbook/assets/archivos-subir.png" alt=""><figcaption></figcaption></figure>
+
+    > **Importante:** la imagen no puede pesar más de **0,3 MiB**. Si pesa más, no se podrá subir.
 *   Si has clicado en el recuadro, busca la imagen en tu ordenador, selecciónala y clica en **Abrir**.<br>
 
     <figure><img src="../.gitbook/assets/archivos-abrir.png" alt=""><figcaption></figcaption></figure>
@@ -45,7 +47,9 @@ A continuación, se detallan los pasos a seguir:
 {% step %}
 ### Selecciona los destinatarios
 
-*   Dirígete al menú lateral izquierdo, selecciona **Jugadores** y marca los jugadores a los que quieres enviar el correo. Puedes usar los filtros de cada columna. Para más detalle, consulta [Cómo enviar un correo masivo a clientes](../../jugadores/jugadores/como-enviar-un-correo-masivo-a-clientes.md).<br>
+*   Dirígete al menú lateral izquierdo, selecciona **Jugadores** y marca los jugadores a los que quieres enviar el correo. Puedes usar los filtros de cada columna. Para más detalle, consulta este artículo:
+
+    <a href="../../jugadores/jugadores/como-enviar-un-correo-masivo-a-clientes.md" class="button primary">Cómo enviar un correo masivo a clientes</a>
 
     <figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 *   Clica en el icono del sobre y elige **Email**.<br>
