@@ -2,23 +2,44 @@
 
 Puedes incluir imágenes en los correos enviados desde Taykus para personalizar tus comunicaciones y hacerlas más visuales.
 
-Para insertar una imagen, primero tienes que subirla a los archivos de Comunicaciones, porque el editor la añade con su dirección (URL).
+Para insertar una imagen, primero tienes que subirla a la pestaña **Archivos** de Comunicaciones, porque el editor la añade con su dirección (URL).
 
 A continuación, se detallan los pasos a seguir:
 
 {% stepper %}
 {% step %}
-### Sube la imagen a Archivos
+### Acceso a Archivos
 
 * Clica en el icono ⚙ de la esquina superior derecha y entra en **Configuración**.
-* Entra en **Comunicaciones** y abre la pestaña **Archivos**.
-* Sube la imagen desde tu ordenador. Una vez subida, aparece en la lista de archivos.
+*   Clica en **Comunicaciones**.<br>
+
+    <figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+* Abre la pestaña **Archivos**.
+{% endstep %}
+
+{% step %}
+### Sube la imagen
+
+*   Clica en el lápiz <i class="fa-pen">:pen:</i> que hay junto a **Archivos**.<br>
+
+    <div align="left"><figure><img src="../.gitbook/assets/archivos-lapiz.png" alt=""><figcaption></figcaption></figure></div>
+*   Se abre **Subir Archivos**. Clica en el recuadro **CLICK OR DROP** o arrastra la imagen hasta él.<br>
+
+    <figure><img src="../.gitbook/assets/archivos-subir.png" alt=""><figcaption></figcaption></figure>
+*   Si has clicado en el recuadro, busca la imagen en tu ordenador, selecciónala y clica en **Abrir**.<br>
+
+    <figure><img src="../.gitbook/assets/archivos-abrir.png" alt=""><figcaption></figcaption></figure>
+*   Verás la imagen debajo del recuadro. Clica en el icono de guardar <i class="fa-floppy-disk">:floppy-disk:</i>.<br>
+
+    <figure><img src="../.gitbook/assets/archivos-guardar.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Copia la dirección de la imagen
 
-* Junto a la imagen, clica en **Copiar en el portapapeles**. Se copia la dirección (URL) de la imagen.
+*   La imagen aparece en la pestaña **Archivos**. Clica en **Copiar enlace al porta papeles**, encima de la imagen. Se copia su dirección (URL).<br>
+
+    <figure><img src="../.gitbook/assets/archivos-copiar-enlace.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
