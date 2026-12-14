@@ -2,10 +2,6 @@
 
 Si una reserva múltiple ya ha empezado, puedes cancelar solo las reservas que quedan por jugar y mantener las que ya han pasado. Es útil cuando un jugador deja de venir, cambia una planificación fija o el club necesita liberar las próximas fechas sin tocar el historial.
 
-### Vídeo explicativo
-
-{% embed url="https://youtu.be/ehAQhAR0FKU" %}
-
 A continuación, se detallan los pasos a seguir:
 
 {% stepper %}

@@ -2,10 +2,6 @@
 
 Desde el listado de reservas múltiples puedes cancelar muchas reservas de una vez, sin tener que hacerlo una a una. Cada acción permite cancelar hasta **100 reservas**.
 
-### Vídeo explicativo
-
-{% embed url="https://youtu.be/dfZGPsTuPnk" %}
-
 A continuación, se detallan los pasos a seguir:
 
 {% stepper %}

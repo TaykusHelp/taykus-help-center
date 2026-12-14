@@ -2,10 +2,6 @@
 
 Puedes cambiar el número máximo de participantes de muchas reservas a la vez, por ejemplo si cambia el aforo de una actividad o la organización de las plazas. El cambio se puede aplicar a toda la reserva múltiple o solo a unas fechas.
 
-### Vídeo explicativo
-
-{% embed url="https://youtu.be/zbh5PRkP59k" %}
-
 A continuación, se detallan los pasos a seguir:
 
 {% stepper %}

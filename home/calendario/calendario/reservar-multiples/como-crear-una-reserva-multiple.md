@@ -4,10 +4,6 @@ La **reserva múltiple** crea varias reservas a la vez. Es muy útil cuando un j
 
 En una misma reserva múltiple puedes elegir varios **recursos**, **fechas**, **días** y **horarios**.
 
-### Vídeo explicativo
-
-{% embed url="https://youtu.be/Wf7-vtLXeM0" %}
-
 A continuación, se detallan los pasos a seguir:
 
 {% stepper %}
