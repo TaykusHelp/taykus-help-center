@@ -22,8 +22,10 @@ A continuación, se detallan los pasos a seguir:
 ### Selección de reservas
 
 * Localiza en el listado la reserva múltiple que quieres cancelar y clica sobre su **ID**.
-* Verás todas las reservas que forman parte de ella.
-*   Clica sobre **ID** en la cabecera para seleccionarlas todas.
+*   Las reservas que la forman salen repartidas en dos pestañas: **Próximas** (las que aún no han llegado) y **Pasadas** (las que ya han pasado). Entre paréntesis ves cuántas hay en cada una.<br>
+
+    <figure><img src="../../../.gitbook/assets/multiples-proximas-pasadas.png" alt=""><figcaption></figcaption></figure>
+*   Clica sobre **ID** en la cabecera para seleccionarlas todas. Hazlo en la pestaña **Próximas**. Se seleccionan las reservas que tienes a la vista en la pestaña abierta: si el listado muestra 20, se marcan 20; si muestra 100, se marcan 100.
 
     <figure><img src="../../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}

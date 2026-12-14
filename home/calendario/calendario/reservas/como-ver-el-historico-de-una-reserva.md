@@ -1,8 +1,6 @@
 # Cómo ver el histórico de una reserva
 
-En el histórico de una reserva ves todo lo que ha pasado con ella y quién lo ha hecho: quién la creó, quién la modificó, quién se apuntó, quién se salió o fue eliminado y quién la canceló.
-
-> Los pagos de la reserva no aparecen en el histórico.
+En el histórico de una reserva ves todo lo que ha pasado con ella y quién lo ha hecho: quién la creó, quién la modificó, quién se apuntó, quién se salió o fue eliminado y quién la canceló. También ves todos los pagos de la reserva.
 
 Puedes llegar al histórico desde el calendario o desde el listado de reservas.
 
@@ -26,9 +24,12 @@ A continuación, se detallan los pasos a seguir:
 {% step %}
 ### Ver el histórico
 
-*   Entra en la pestaña **Histórico**.
+*   Entra en la pestaña **Histórico**. En **Cambios** ves todo lo que ha pasado con la reserva.
 
     <figure><img src="../../.gitbook/assets/reserva-historico.png" alt=""><figcaption></figcaption></figure>
+*   Clica en **Pagos** para ver los pagos de la reserva. De cada pago ves cuándo se hizo, quién lo cobró, el importe, a quién se cobró y de qué plaza, con qué forma de pago y desde dónde (por ejemplo, desde el CRM).
+
+    <figure><img src="../../.gitbook/assets/reserva-historico-pagos.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -48,7 +49,7 @@ Esta forma te sirve también para las reservas canceladas, que ya no salen en el
 ### Ver el histórico
 
 * Clica en el **Id** de la reserva.
-* Entra en la pestaña **Histórico**.
+* Entra en la pestaña **Histórico**. En **Cambios** ves lo que ha pasado con la reserva y en **Pagos**, sus pagos.
 {% endstep %}
 {% endstepper %}
 

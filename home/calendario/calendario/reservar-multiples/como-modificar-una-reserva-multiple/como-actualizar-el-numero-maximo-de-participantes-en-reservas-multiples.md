@@ -17,15 +17,15 @@ A continuación, se detallan los pasos a seguir:
 
     <figure><img src="../../../.gitbook/assets/image (112).png" alt=""><figcaption></figcaption></figure>
 * Localiza la reserva múltiple que quieres modificar y clica sobre su **ID**.
-* Verás el listado de todas las reservas que forman parte de ella.
+*   Las reservas que la forman salen repartidas en dos pestañas: **Próximas** (las que aún no han llegado) y **Pasadas** (las que ya han pasado). Entre paréntesis ves cuántas hay en cada una.<br>
 
-<figure><img src="../../../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/multiples-proximas-pasadas.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Selección de las reservas
 
-* **Para cambiar todas las reservas:** clica sobre **ID** en la cabecera para seleccionarlas todas.
+* **Para cambiar todas las reservas:** clica sobre **ID** en la cabecera para seleccionarlas todas. Se seleccionan las reservas que tienes a la vista en la pestaña abierta: si el listado muestra 20, se marcan 20; si muestra 100, se marcan 100.
 * **Para cambiar solo una fecha o un periodo:** filtra antes por la columna **Inicio**:
   * Clica sobre las tres líneas horizontales de la columna.
   *   Elige **Mayor que** para cambiar las reservas a partir de una fecha.

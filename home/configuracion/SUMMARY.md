@@ -34,7 +34,7 @@
     * [Empresas clientes](configuracion/ventas/empresas-clientes/README.md)
       * [Cómo crear empresas cliente en el sistema](configuracion/ventas/empresas-clientes/como-crear-empresas-cliente-en-el-sistema.md)
       * [Cómo editar los datos de una empresa cliente](configuracion/ventas/empresas-clientes/como-editar-los-datos-de-una-empresa-cliente.md)
-    * [Cómo crear o modificar un pie del ticket](configuracion/ventas/como-crear-o-modificar-un-pie-del-ticket.md)
+    * [Cómo crear o modificar el pie del ticket y de la factura](configuracion/ventas/como-crear-o-modificar-un-pie-del-ticket.md)
     * [Bonos](configuracion/ventas/bonos/README.md)
       * [Cómo crear un bono sesiones](configuracion/ventas/bonos/como-crear-un-bono-sesiones.md)
       * [Cómo crear un bono de horas](configuracion/ventas/bonos/como-crear-un-bono-de-horas.md)
