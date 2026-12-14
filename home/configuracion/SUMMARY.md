@@ -79,3 +79,4 @@
     * [Cómo dar permisos en Taykus Pro](configuracion/permisos-taykus-pro/como-dar-permisos-en-taykus-pro.md)
   * [👤 Usuarios](configuracion/usuarios/README.md)
     * [Cómo crear un usuario](configuracion/usuarios/como-crear-un-usuario.md)
+    * [Cómo desactivar un usuario](configuracion/usuarios/como-desactivar-un-usuario.md)
