@@ -25,7 +25,7 @@ A continuación, se detallan los pasos a seguir:
 ### Completar los datos
 
 * **Nombre:** nombre descriptivo del servicio.
-* **Logo:** opcional. Ayuda a reconocer el producto en el TPV.
+* **Logo:** opcional.
 * **Categoría:** viene marcada como **Artículo** por defecto. Cámbiala a **Servicio**.
 * **Tipo de producto:** elige uno de los tipos de producto que ya tengas creados.
 * **Precio bruto:** precio de venta al público.
@@ -34,7 +34,8 @@ A continuación, se detallan los pasos a seguir:
 * **Puntos de fidelización:** cantidad que se recarga en el bono monedero del cliente por cada unidad comprada, en la unidad mínima de tu moneda (en euros, céntimos). Por ejemplo, si escribes 2, el cliente recibe 2 céntimos por cada unidad que compre.
 * **Puede ser un extra:** márcala para poder añadir este servicio como suplemento.
 * **Venta online:** márcala si se puede comprar por internet.
-* **Venta en TPV:** márcala para poder cobrarlo desde la caja.
+
+> **Importante:** aunque en la ficha aparecen las casillas **Venta en TPV** y **Acceso Rápido en TPV**, los servicios no se pueden vender desde el TPV.
 
 > En los desplegables solo aparecen cinco opciones. Si no ves la que buscas, empieza a escribir su nombre.
 {% endstep %}
