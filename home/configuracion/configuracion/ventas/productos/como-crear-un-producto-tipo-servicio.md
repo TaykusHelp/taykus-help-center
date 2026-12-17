@@ -2,6 +2,8 @@
 
 Los productos de tipo **Servicio** son los que tienen una duración, como una reserva de pádel, una clase o una sesión. En su ficha se define cuánto duran, cuánto cuestan y cómo se venden, y el sistema los usa para calcular la disponibilidad y el precio de las reservas.
 
+> **Importante:** los servicios son para las pistas. No salen en el TPV.
+
 A continuación, se detallan los pasos a seguir:
 
 {% stepper %}
@@ -18,7 +20,7 @@ A continuación, se detallan los pasos a seguir:
 * Clica en :heavy\_plus\_sign:.
 * Se abrirá la ficha del producto:
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (53).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/producto-servicio-ficha.png" alt=""><figcaption></figcaption></figure></div>
 {% endstep %}
 
 {% step %}
@@ -34,8 +36,6 @@ A continuación, se detallan los pasos a seguir:
 * **Puntos de fidelización:** cantidad que se recarga en el bono monedero del cliente por cada unidad comprada, en la unidad mínima de tu moneda (en euros, céntimos). Por ejemplo, si escribes 2, el cliente recibe 2 céntimos por cada unidad que compre.
 * **Puede ser un extra:** márcala para poder añadir este servicio como suplemento.
 * **Venta online:** márcala si se puede comprar por internet.
-
-> **Importante:** aunque en la ficha aparecen las casillas **Venta en TPV** y **Acceso Rápido en TPV**, los servicios no se pueden vender desde el TPV.
 
 > En los desplegables solo aparecen cinco opciones. Si no ves la que buscas, empieza a escribir su nombre.
 {% endstep %}
