@@ -1,6 +1,6 @@
 # Cómo hacer una venta
 
-El TPV permite registrar ventas de productos y servicios de forma rápida y segura, asegurando que todos los movimientos queden correctamente reflejados en caja. Aunque el proceso es sencillo, es importante seguir los pasos adecuados para evitar errores en cobros o descuadres.
+El TPV permite registrar ventas de productos de forma rápida y segura, asegurando que todos los movimientos queden correctamente reflejados en caja. Aunque el proceso es sencillo, es importante seguir los pasos adecuados para evitar errores en cobros o descuadres.
 
 En este artículo explicamos cómo realizar una venta desde el TPV paso a paso.
 
