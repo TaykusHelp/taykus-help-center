@@ -54,7 +54,7 @@
       * [Cómo cerrar el club entre dos fechas](configuracion/reservas/horarios/como-cerrar-el-club-entre-dos-fechas.md)
       * [Cómo poner horario de festivo](configuracion/reservas/horarios/como-poner-horario-de-festivo.md)
     * [Precios por calendario](configuracion/reservas/precios-por-calendario/README.md)
-      * [Cómo poner precios al horario](configuracion/reservas/precios-por-calendario/como-poner-precios-al-horario.md)
+      * [Cómo crear y programar un calendario de precios](configuracion/reservas/precios-por-calendario/como-poner-precios-al-horario.md)
       * [Cómo poner precios de festivo](configuracion/reservas/precios-por-calendario/como-poner-precios-de-festivo.md)
       * [Cómo modificar los precios](configuracion/reservas/precios-por-calendario/como-modificar-los-precios.md)
     * [Extras automáticos](configuracion/reservas/extras-automaticos/README.md)

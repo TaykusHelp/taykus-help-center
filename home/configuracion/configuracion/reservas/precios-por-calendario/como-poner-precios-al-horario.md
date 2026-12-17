@@ -2,7 +2,7 @@
 icon: display-chart-up-circle-dollar
 ---
 
-# Cómo poner precios al horario
+# Cómo crear y programar un calendario de precios
 
 En **Precios por calendario** se decide qué precio tiene cada reserva según el día y la hora. Por ejemplo, puedes cobrar distinto en hora punta y en hora valle. Cada franja usa un producto de tipo **Servicio**, que es el que marca el precio.
 
