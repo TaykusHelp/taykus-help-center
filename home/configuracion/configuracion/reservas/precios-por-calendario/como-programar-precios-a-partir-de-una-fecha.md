@@ -71,7 +71,11 @@ Puedes hacerlo de dos formas. Elige la que te resulte más cómoda.
 **Opción 2: borrar las franjas copiadas y crearlas de nuevo**
 
 * En la copia, ve a la pestaña **Precios**.
-* Marca la casilla de las franjas copiadas y clica en la papelera para borrarlas.
+* Marca la casilla de las franjas copiadas. Para marcarlas todas a la vez, usa la casilla de la cabecera, junto a **Id**.
+* Clica en la papelera.
+*   Se abrirá la ventana **Borrar**. Clica en **OK**.
+
+    <div align="left"><figure><img src="../../../.gitbook/assets/precios-franjas-borrar.png" alt=""><figcaption></figcaption></figure></div>
 * Crea las franjas con los precios nuevos. Se hace igual que en cualquier calendario de precios: sigue el paso **Añadir las franjas de precio** de este artículo:
 
   <a href="como-poner-precios-al-horario.md" class="button primary">Cómo crear un calendario de precios</a>
