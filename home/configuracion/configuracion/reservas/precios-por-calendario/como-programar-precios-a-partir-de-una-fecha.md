@@ -53,6 +53,10 @@ Lo primero es crear los precios nuevos. Cada precio nuevo tiene que ser un produ
 {% step %}
 ### Cambiar los precios de la copia
 
+Puedes hacerlo de dos formas. Elige la que te resulte más cómoda.
+
+**Opción 1: cambiar el producto de cada franja**
+
 * En la copia, ve a la pestaña **Precios**.
 * Ensancha la columna **Productos** arrastrando su borde hacia la derecha.
 *   En cada franja, clica en el espacio en blanco señalado.<br>
@@ -63,6 +67,14 @@ Lo primero es crear los precios nuevos. Cada precio nuevo tiene que ser un produ
     <div align="left"><figure><img src="../../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure></div>
 * Busca el producto con el precio nuevo, selecciónalo y pulsa **Enter**.
 * Repite en cada franja.
+
+**Opción 2: borrar las franjas copiadas y crearlas de nuevo**
+
+* En la copia, ve a la pestaña **Precios**.
+* Marca la casilla de las franjas copiadas y clica en la papelera para borrarlas.
+* Crea las franjas con los precios nuevos. Se hace igual que en cualquier calendario de precios: sigue el paso **Añadir las franjas de precio** de este artículo:
+
+  <a href="como-poner-precios-al-horario.md" class="button primary">Cómo crear un calendario de precios</a>
 {% endstep %}
 
 {% step %}
