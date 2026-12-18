@@ -36,8 +36,11 @@ Lo primero es crear los precios nuevos. Cada precio nuevo tiene que ser un produ
 {% step %}
 ### Duplicar el calendario actual
 
-* Clica sobre el **ID** del calendario de precios que va a cambiar.
-* Clica en **Duplicar**.
+* En la lista, marca la casilla del calendario de precios que va a cambiar.
+*   Clica en **Duplicar Calendario**, arriba a la izquierda.
+
+    <div align="left"><figure><img src="../../../.gitbook/assets/precios-calendario-duplicar.png" alt=""><figcaption></figcaption></figure></div>
+* Clica sobre el **ID** de la copia para abrirla.
 * En la copia, cambia estos campos:
   * **Nombre:** uno que diga los días y desde cuándo vale, por ejemplo _Lunes a Viernes 2027_. Así no se confunde con el anterior.
   * **Inicio:** el día del cambio a las 00:00. Por ejemplo, si los precios nuevos empiezan el 1 de enero, pon 01/01/2027 00:00.
