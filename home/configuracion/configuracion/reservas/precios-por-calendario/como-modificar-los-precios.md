@@ -14,6 +14,10 @@ Los precios de las reservas dependen de las franjas configuradas en **Precios po
 >
 > <a href="../../ventas/productos/como-crear-un-producto-tipo-servicio.md" class="button primary" data-icon="box">Cómo crear un producto tipo Servicio</a>
 
+> **Importante:** el cambio se aplica desde ya. Si quieres que los precios nuevos empiecen en una fecha concreta, consulta este artículo:
+>
+> <a href="como-programar-precios-a-partir-de-una-fecha.md" class="button primary">Cómo programar precios a partir de una fecha</a>
+
 A continuación, se detallan los pasos a seguir:
 
 {% stepper %}

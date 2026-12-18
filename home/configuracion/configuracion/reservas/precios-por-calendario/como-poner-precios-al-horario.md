@@ -72,3 +72,7 @@ Dentro de un mismo día puedes tener varias franjas con precios distintos (por e
 * **La reserva sale a 0 €:** revisa que la pista está añadida en la franja, que la franja cubre la hora de la reserva y, si termina a las 00:00 o más tarde, que está marcada **Finaliza al día siguiente**.
 * **He ampliado el horario de apertura y no me deja reservar en las horas nuevas:** amplía también aquí la franja de precio. El horario y los precios tienen que cubrir las mismas horas.
 * **Un festivo cobra el precio normal:** revisa que el calendario de precios de festivo tiene una prioridad más alta que el de entre semana.
+
+Si quieres que unos precios nuevos empiecen a cobrarse en una fecha concreta, consulta este artículo:
+
+<a href="como-programar-precios-a-partir-de-una-fecha.md" class="button primary">Cómo programar precios a partir de una fecha</a>

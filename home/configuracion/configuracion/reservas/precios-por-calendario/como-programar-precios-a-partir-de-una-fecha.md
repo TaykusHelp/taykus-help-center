@@ -40,6 +40,7 @@ Lo primero es crear los precios nuevos. Cada precio nuevo tiene que ser un produ
 *   Clica en **Duplicar Calendario**, arriba a la izquierda.
 
     <div align="left"><figure><img src="../../../.gitbook/assets/precios-calendario-duplicar.png" alt=""><figcaption></figcaption></figure></div>
+* La copia aparece al final de la lista, con el mismo nombre y **(Copia)** al final. Trae todo lo del original: las franjas de precio, las excepciones y las fechas.
 * Clica sobre el **ID** de la copia para abrirla.
 * En la copia, cambia estos campos:
   * **Nombre:** uno que diga los días y desde cuándo vale, por ejemplo _Lunes a Viernes 2027_. Así no se confunde con el anterior.
@@ -83,14 +84,13 @@ Si cambian los precios de varios calendarios (por ejemplo, entre semana y fin de
 
 > **Importante:** las reservas que ya estén hechas para después del cambio se quedan con el precio antiguo.
 >
-> * Las hechas desde el panel del club puedes actualizarlas a mano desde la reserva.
+> * Las hechas desde el panel del club puedes actualizarlas a mano, abriendo la reserva y pulsando **Actualizar precio**.
 > * Las hechas por los jugadores desde la web o la app no se pueden actualizar.
 
 ## Si algo no funciona
 
 * **Desde el día del cambio las reservas salen a 0 €:** revisa que la copia tiene todas las franjas y que su **Inicio** coincide con el **Fin** del calendario antiguo.
 * **Se sigue cobrando el precio antiguo:** revisa la fecha de **Fin** del calendario antiguo y que la copia tiene la misma prioridad.
-* **Un festivo cobra el precio normal:** revisa que la copia tiene los festivos en la pestaña **Excepciones**. Las del calendario antiguo dejan de valer a partir de su fecha de fin.
 
 Para ver con detalle cada campo del calendario de precios, consulta este artículo:
 
