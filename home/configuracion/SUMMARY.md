@@ -57,6 +57,7 @@
       * [Cómo crear un calendario de precios](configuracion/reservas/precios-por-calendario/como-poner-precios-al-horario.md)
       * [Cómo poner precios de festivo](configuracion/reservas/precios-por-calendario/como-poner-precios-de-festivo.md)
       * [Cómo modificar los precios](configuracion/reservas/precios-por-calendario/como-modificar-los-precios.md)
+      * [Cómo programar precios a partir de una fecha](configuracion/reservas/precios-por-calendario/como-programar-precios-a-partir-de-una-fecha.md)
     * [Extras automáticos](configuracion/reservas/extras-automaticos/README.md)
       * [Cómo crear o añadir un extra automático](configuracion/reservas/extras-automaticos/como-crear-o-anadir-un-extra-automatico.md)
     * [Tipos de reserva](configuracion/reservas/tipos-de-reserva/README.md)
